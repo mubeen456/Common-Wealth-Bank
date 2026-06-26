@@ -1,0 +1,6 @@
+git checkout -b feature/goal-icons
+git add .
+git commit -m "Add goal icon support across backend frontend and tests"
+git push origin feature/goal-icons
+
+Then create a GitHub Pull Request and submit the PR link.
